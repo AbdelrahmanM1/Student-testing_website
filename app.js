@@ -1,9 +1,10 @@
+// I AM LAZY SO AI MADE THIS, AND I KNOW THIS IS A SHIT CODE, ANYONE CAN CHEAT AND CHOOSE THE RIGHT ANSWERS BUT I AM LAZY, SO YES I HATE AI
 const questions = [
   {
     question: "What is 2 + 3?",
     answers: [
       { text: "4", correct: false },
-      { text: "5", correct: true },
+      { text: "5", correct: true }, // here this a bullshit
       { text: "6", correct: false },
     ],
   },
@@ -11,20 +12,22 @@ const questions = [
     question: "Which language runs in the browser?",
     answers: [
       { text: "Python", correct: false },
-      { text: "JavaScript", correct: true },
+      { text: "JavaScript", correct: true }, // and this is bullshit as well
       { text: "C++", correct: false },
     ],
   },
   {
     question: "HTML stands for?",
     answers: [
-      { text: "HyperText Markup Language", correct: true },
+      { text: "HyperText Markup Language", correct: true }, // and this as well bullShit
       { text: "Hyper Tool Multi Language", correct: false },
       { text: "Home Tool Markup Language", correct: false },
     ],
   },
 ];
 
+
+// WOW! AMAZING CONSTANTS FOR DOM 
 const questionContainer = document.getElementById("question-container");
 const answersContainer = document.getElementById("answers-container");
 const nextBtn = document.getElementById("next-btn");
@@ -32,6 +35,8 @@ const resultDiv = document.getElementById("result");
 const gradeText = document.getElementById("grade");
 const restartBtn = document.getElementById("restart-btn");
 
+
+// I LIKE THIS BUT I STILL HATE AI
 let currentQuestionIndex = 0;
 let score = 0;
 
@@ -86,3 +91,6 @@ function showResult() {
 restartBtn.addEventListener("click", startQuiz);
 
 startQuiz();
+
+
+// WOW THIS CODE IS REALLY SHITTY BUT I AM LAZY SO YES AI HELPED ME TO MAKE THIS
