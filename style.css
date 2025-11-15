@@ -59,3 +59,20 @@ h1 {
 .answer-btn:hover {
   background: #d8e0ff;
 }
+
+/* visual feedback for answers */
+.answer-btn.correct {
+  background: #e6ffec;
+  border-color: #36b37e;
+  color: #064e3b;
+}
+.answer-btn.wrong {
+  background: #ffecec;
+  border-color: #ff6b6b;
+  color: #6b0b0b;
+}
+
+.answer-btn[disabled] {
+  opacity: 0.9;
+  cursor: not-allowed;
+}

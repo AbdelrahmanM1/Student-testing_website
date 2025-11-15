@@ -13,15 +13,21 @@
 <body>
   <div class="container">
     <h1>Student Test</h1>
-    <div id="quiz">
+    <div id="name-input-container">
+      <label for="name-input">Enter your name:</label>
+      <input type="text" id="name-input" placeholder="Your Name" />
+      <button id="start-btn" class="btn">Start Quiz</button>
+    </div>
+    <div id="quiz" class="hidden" aria-live="polite">
       <div id="question-container"></div>
       <div id="answers-container"></div>
-      <button id="next-btn" class="btn">Next</button>
+      <button id="next-btn" class="btn hidden">Next</button>
     </div>
     <div id="result" class="hidden">
       <h2>Your Final Grade:</h2>
-      <p id="grade"></p>
+      <p id="grade" role="status" aria-live="polite"></p>
       <button id="restart-btn" class="btn">Restart</button>
+      <button id="download-btn" class="btn">Download your result</button>
     </div>
   </div>
   <script src="app.js"></script>
